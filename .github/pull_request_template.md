@@ -6,6 +6,7 @@ Work item: AB#
 <!-- Describe what you changed and why -->
 
 ## How it was tested
+Test case(s) covered in this PR:
 - [ ] Ran it locally
 - [ ] Added or updated tests
 - [ ] Checked in the browser (frontend changes only)
